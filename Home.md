@@ -11,4 +11,7 @@ Instalasi :
 
 User : 
 * [Kasir](https://github.com/uzzielpelawak/nimbuscafe.id/wiki/Instalasi---Kasir#akun-kasir)
-* Teknisi
+* Teknisi 
+1. Login CMS
+2. Menu Technicians
+3. Login Technicians di Client `CTRL + ALT + DEL` saat tampilan login, maka menu Login as Tech akan keluar.
