@@ -6,5 +6,5 @@ Basa-basi seputar NimbusCafe :
 
 Instalasi : 
 
-* Kasir
-* Client
+* [Kasir](https://github.com/uzzielpelawak/nimbuscafe.id/wiki/Instalasi---Kasir)
+* [Klien](https://github.com/uzzielpelawak/nimbuscafe.id/wiki/Instalasi---Klien)
