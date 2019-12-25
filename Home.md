@@ -8,3 +8,7 @@ Instalasi :
 
 * [Kasir](https://github.com/uzzielpelawak/nimbuscafe.id/wiki/Instalasi---Kasir)
 * [Klien](https://github.com/uzzielpelawak/nimbuscafe.id/wiki/Instalasi---Klien)
+
+User : 
+* [Kasir](https://github.com/uzzielpelawak/nimbuscafe.id/wiki/Instalasi---Kasir#akun-kasir)
+* Teknisi
