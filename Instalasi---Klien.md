@@ -9,7 +9,7 @@
 1. Client for Microsoft Networks
 2. File and Printer Sharing for Microsoft Networks
 
-![Flie Printer](https://drive.google.com/uc?export=view&id=1y7eOw_aPOYgF7j15Qumys-97fGes8GVd)
+![Flie Printer](https://drive.google.com/uc?export=view&id=1XiwmojSl7p44Wrc_RyeWQrFJT9GGhcpw)
 
 ### Mulai Install
 * Download versi terbaru Aplikasi Nimbus di nimbuscafe.id.
